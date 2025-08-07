@@ -1,0 +1,68 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 1,
+			"hideicon": false,
+			"hideiconafter": 1,
+			"iconurl": "",
+			"disableicontext": false,
+			"iconposition": 1,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": false,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 2,
+				"buttontext": "<TextStyle.Red> Welcome </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Welcome On Light's servers </>",
+						"text": "   \r\n\r\n\r\n Hi, all Community has been a close-knit community of gamers since January 2016. 1 Owner 3 Admins to help you ingame and on discord. System ticket on discord.\r\nI offer 46 servers between ASE & ASA with different dinos mods.\r\n\r\n      1. F1 For shop - Hold X on XBOX - Hold square on PS5\r\n      2. Dino finder in your inventory click on map and open finder.\r\n      3. Tab donation to buy item and dinos.\r\n      \r\n     \r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> Settings </>",
+						"text": "      \r\n\r\n\r\n          ● XP: x10, Harvest: x25, Taming: x25\r\n          ● Breed x10, Gestation: x10, Egg Hatch: x10\r\n          ● Player Level: 105\r\n          ● Dinos Level Wild 150 - After Tame 225\r\n          \r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Rules </>",
+				"imageurl": "https://i.imgur.com/YqOg6z4.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Rules </>",
+						"text": "\r\n\r\n\r\n\r\n1. Do not glitch, insults, racism, abuse or cheat. Mesh = Rip all your structures + reset points.\r\n2. Forbidden to put public teleporter, no obelisk turrets, dinos.\r\n3. No random turrets on the map.\r\n4. Pick up your FOB after a raid you have 12h.\r\n5. Use a dino or an item to enter in a rat hole is not allowed like teleporter soultrap a grappling hook etc.... Rip your base.\r\n6. Forbidden on setting up a personal store ... Rip structures.\r\n7. If you use Ark Data to transfert your stuff you have 2H to travel (no refund).\r\n09. Put a dino tracker inside your dinos to recover them if they disappear on the map or in the mesh I won't join for that anymore \r\n10. Your inventory will not be replaced if it is lost. As such please make BPs of any items, clone all your tames and soultrap them.\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Donation </>",
+				"imageurl": "https://i.imgur.com/zDVrnF1.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Donation </>",
+						"text": "   \r\n\r\n\r\n By default, you start with 0 points and you have 30 points every 20 minutes.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n     In you character click on AAT to find your EOSID.\r\n     After purchase, wait 2 minutes for your kit to be in your inventory.\r\n     All donations allow to keep the servers alive and to buy new slots.\r\n"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "<TextStyle.Violet> Discord </>",
+				"url": "https://discord.gg/ck53jj2EB5"
+			},
+			{
+				"text": "<TextStyle.Yellow> Donate </>",
+				"url": "https://light.tip4serv.com/category/nitrado-pvpx25"
+			}
+		],
+		"version": 2
+	}
+}
